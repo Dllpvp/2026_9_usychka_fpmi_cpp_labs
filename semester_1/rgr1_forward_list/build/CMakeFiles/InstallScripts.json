@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/dllpvp/2026_9_usychka_fpmi_cpp_labs/semester_1/rgr1_forward_list/build/cmake_install.cmake",
+		"/home/dllpvp/2026_9_usychka_fpmi_cpp_labs/semester_1/rgr1_forward_list/build/forward_list/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
