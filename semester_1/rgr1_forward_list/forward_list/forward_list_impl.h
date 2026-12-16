@@ -40,8 +40,9 @@ private:
         }
 
         bool operator==(const ForwardListIterator& other) const {
-            // your code goes here
+            return position_ == other.position_;
         }
+
 
         bool operator!=(const ForwardListIterator& other) const {
             return !(*this == other);
@@ -55,8 +56,10 @@ private:
             return &position_->value_;
         }
 
+
     private:
         Node* position_;
+        friend class ForwardList;
     };
 
 public:
@@ -104,6 +107,7 @@ public:
     // operator= overloading
     ForwardList& operator=(const ForwardList&);
 
+
     // destructor
     ~ForwardList();
 
@@ -147,6 +151,11 @@ public:
     void SpliceAfter(ConstIterator /*pos*/, ForwardList& /*other*/, ConstIterator /*first*/,
                      ConstIterator /*last*/);
 
+
 private:
     // your code goes here
+    Node* head_;
+    size_t size_;
 };
+
+
