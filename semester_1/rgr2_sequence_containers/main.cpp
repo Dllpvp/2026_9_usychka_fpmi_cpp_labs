@@ -182,7 +182,7 @@ void zastavka() {
     nazvanie();
     cout << cl2 << "                CB Spotify implementation" << cl0 << endl;
 }
-
+//TODO: Pofiksit` dlinu proigrivanyja
 void animaciyaPlejera() {
     const string bloki[8] = {"▁", "▂", "▃", "▄", "▅", "▆", "▇", "█"};
 
